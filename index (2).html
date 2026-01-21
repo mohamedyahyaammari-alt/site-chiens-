@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie de Chiens</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #ff9800;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #ffb74d;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            background-color: white;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            display: block;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .gallery-item h3 {
+            margin: 10px;
+            font-size: 1.2em;
+        }
+
+        .gallery-item p {
+            margin: 0 10px 10px 10px;
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #ff9800;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Galerie de Chiens</h1>
+        <p>Découvrez nos amis à quatre pattes !</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Galerie</a>
+        <a href="info.html">Informations</a>
+    </nav>
+
+    <main>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://placedog.net/500/300?id=1" alt="Chien 1">
+                <h3>Labrador</h3>
+                <p>Le Labrador est très amical et loyal.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://placedog.net/500/300?id=2" alt="Chien 2">
+                <h3>Beagle</h3>
+                <p>Le Beagle est curieux et très actif.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://placedog.net/500/300?id=3" alt="Chien 3">
+                <h3>Golden Retriever</h3>
+                <p>Le Golden Retriever est doux et intelligent.</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://placedog.net/500/300?id=4" alt="Chien 4">
+                <h3>Bulldog</h3>
+                <p>Le Bulldog est calme et affectueux.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Galerie de Chiens
+    </footer>
+</body>
+</html>
